@@ -1,6 +1,7 @@
-# Dashboard Data Interaktif (Netflix + Mode Generik)
+# Dashboard Netflix Titles
 
-Dashboard Streamlit dengan tema gelap ala Netflix untuk dataset Netflix Titles, plus mode generik yang bisa membaca CSV/Excel/JSON/Parquet apa pun dengan deteksi kolom otomatis.
+Dashboard Streamlit bertema Netflix untuk analisis dataset 
+etflix_titles.csv dengan filter interaktif, visualisasi lengkap, dan interpretasi dinamis di bawah setiap chart.
 
 ## Cara menjalankan
 
@@ -29,11 +30,11 @@ data/             # dataset bawaan (Netflix)
 
 ## Fitur
 
-- Dataset bawaan: Netflix Titles (dengan pembersihan rating/durasi, parse tanggal, pecah multi-nilai).
-- Upload dataset apa pun: auto-detect kolom tanggal/numerik/kategorikal/teks, filter otomatis.
-- Filter, KPI, tab Overview/Tren/Kategori/Distribusi/Relasi/Data/Insight/Ekspor.
-- Ekspor data (CSV/Excel), chart (HTML, PNG on-demand), insight, state filter (JSON), semua chart (ZIP).
-- Bookmark filter via state; multi-file upload (concat/join).
+- Fokus pada dataset data/netflix_titles.csv.
+- Filter interaktif (tipe, tahun, rating, negara, genre, tanggal ditambahkan, pencarian).
+- Visualisasi lengkap dengan interpretasi dinamis di bawah setiap chart.
+- Tema gelap/terang, navigasi tab ala Netflix, panel filter dapat dilipat.
+- Ekspor data (CSV/Excel), chart (HTML/PNG on-demand/ZIP), insight, state filter (JSON).
 
 ## Catatan
 
